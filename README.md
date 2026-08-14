@@ -6,7 +6,7 @@ This repository provides the official PyTorch implementation of the paper:
 
 Bio-ISP is a feedback-guided deep unfolding network for RAW-to-sRGB rendering. The model incorporates human-visual-system-inspired luminance and opponent-color priors and jointly refines illumination and color representations. This repository contains the minimal code required to train and evaluate Bio-ISP on the datasets used in the paper, including the ZRR-to-MAI cross-camera experiment.
 
-The datasets, pretrained checkpoints, generated images, and experiment logs are not distributed in this repository.
+Pretrained weights will be released after the paper is accepted.
 
 ## Datasets
 
@@ -37,8 +37,6 @@ Bio-ISP/
 |-- Losses/                # Training losses
 `-- utils/                 # Metrics and utilities
 ```
-
-The PWC-Net alignment code and aligned ZRR evaluation are not included in this minimal release.
 
 ## Installation
 
